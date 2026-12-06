@@ -1,7 +1,7 @@
 # Perbaikan tampilan GitHub Pages Pulesari
 
 ## Diagnosis
-Website pada URL `https://dusunpulesari-debug.github.io/profildusunpulesariV7/` menampilkan HTML tanpa gaya karena berkas pendukung yang dipanggil oleh HTML tidak tersedia pada repository GitHub yang saat ini terbit.
+Website pada URL `https://dusunpulesari-debug.github.io/profildusunpulesariV12/` menampilkan HTML tanpa gaya karena berkas pendukung yang dipanggil oleh HTML tidak tersedia pada repository GitHub yang saat ini terbit.
 
 Contoh file yang harus ada:
 - `css/app.css`
@@ -55,9 +55,9 @@ Cara yang paling aman adalah menggunakan GitHub Desktop: clone repository, salin
 
 ## Pemeriksaan setelah upload
 Buka URL berikut. Masing-masing harus terbuka dan tidak menghasilkan 404:
-- `https://dusunpulesari-debug.github.io/profildusunpulesariV7/css/app.css`
-- `https://dusunpulesari-debug.github.io/profildusunpulesariV7/assets/beranda-hero.webp`
-- `https://dusunpulesari-debug.github.io/profildusunpulesariV7/js/app.js`
+- `https://dusunpulesari-debug.github.io/profildusunpulesariV12/css/app.css`
+- `https://dusunpulesari-debug.github.io/profildusunpulesariV12/assets/beranda-hero.webp`
+- `https://dusunpulesari-debug.github.io/profildusunpulesariV12/js/app.js`
 
 Jika ketiganya berhasil, buka kembali halaman utama dengan hard refresh (`Ctrl+Shift+R`). Setelah itu, sematkan URL utama GitHub Pages di Google Sites melalui **Sisipkan → Sematkan → Menurut URL**. Jangan tempel kode HTML ke kotak embed.
 

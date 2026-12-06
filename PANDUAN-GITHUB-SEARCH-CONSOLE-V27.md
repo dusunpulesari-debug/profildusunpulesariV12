@@ -18,7 +18,7 @@
 
 ## Google Search Console
 1. Buka Google Search Console: https://search.google.com/search-console
-2. Tambahkan properti **URL prefix**: `https://dusunpulesari-debug.github.io/profildusunpulesariV9/`
+2. Tambahkan properti **URL prefix**: `https://dusunpulesari-debug.github.io/profildusunpulesariV12/`
 3. Pilih metode verifikasi HTML tag atau HTML file. Selesaikan verifikasi sesuai token/file unik yang diberikan Google. Token verifikasi bersifat khusus untuk akun/properti sehingga tidak dapat dibuat sebelumnya di paket ini.
 4. Setelah properti terverifikasi, buka menu **Sitemaps**.
 5. Masukkan `sitemap.xml`, lalu kirim.
