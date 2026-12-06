@@ -1,0 +1,14 @@
+PULESARI WEBSITE V30 — SEO INDEX READY
+
+Perbaikan: meta robots noindex pada 13 halaman publik dihapus dan diganti index,follow. Tag noindex tetap dipertahankan pada 404.html dan pengaturan.html karena keduanya bukan halaman pencarian publik. robots.txt dan sitemap.xml dipertahankan; tanggal sitemap diperbarui menjadi 2026-12-06.
+
+CARA UPDATE REPOSITORY V12:
+1. Ekstrak ZIP ini di komputer.
+2. Buka folder hasil ekstrak.
+3. Upload/replace isi folder ke root repository profildusunpulesariV12 (bukan folder ZIP pembungkus).
+4. Pastikan index.html, profil-dusun.html, sitemap.xml, robots.txt dan folder assets berada di root sesuai struktur ZIP.
+5. Commit changes. Tunggu GitHub Pages selesai deploy.
+6. Buka https://dusunpulesari-debug.github.io/profildusunpulesariV12/robots.txt dan /sitemap.xml untuk memastikan keduanya dapat dibuka.
+7. Di Search Console, uji URL aktif untuk halaman utama dan klik Minta Pengindeksan jika tersedia.
+
+Catatan: menghapus noindex membuat halaman memenuhi syarat untuk diindeks, tetapi Google tetap menentukan kapan/halaman mana yang masuk indeks. Jangan meminta pengindeksan berulang-ulang.
